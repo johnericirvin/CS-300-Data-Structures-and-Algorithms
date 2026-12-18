@@ -2,6 +2,7 @@
 Description: Course projects demonstrating the use of data structures, algorithm efficiency, runtime analysis, and C++ programming.
 
 CS 300 Module Eight Journal Reflection
+
 What was the problem you were solving in the projects for this course?
 
 The main goal of these projects was to develop a program that could organize, search, and display course information for a Computer Science program. In Project One, I evaluated different data structures, including vectors, hash tables, and binary search trees, to determine which would be the most efficient. In Project Two, I applied what I learned to develop a working program that loads course information and displays courses in alphanumeric order.
